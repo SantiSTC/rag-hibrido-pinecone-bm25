@@ -1,0 +1,25 @@
+# Entorno
+venv/
+.venv/
+env/
+
+# Secretos
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generados por la ingesta
+chunks.json
+
+# Cache de modelos de HuggingFace (si quedó dentro del proyecto)
+.cache/
+
+# Editores / SO
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
